@@ -6,6 +6,7 @@
 
 *4th-Year Integrated M.Tech (B.Tech + M.Tech) in Electronics & Communication Engineering @ **IIIT Bangalore** ('28)*
 
+[![Portfolio](https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-unnath.vercel.app-c4654a?style=for-the-badge)](https://unnath.vercel.app)
 [![Resume (1 page)](https://img.shields.io/badge/%F0%9F%93%84_Resume-1_page_PDF-2563eb?style=for-the-badge)](./Unnath_Chittimalla_Resume.pdf)
 [![CV (full)](https://img.shields.io/badge/%F0%9F%93%91_CV-full_PDF-059669?style=for-the-badge)](./Unnath_Chittimalla_CV.pdf)
 
@@ -13,7 +14,7 @@
 [![Email](https://img.shields.io/badge/Email-unnath.chittimalla%40iiitb.ac.in-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:unnath.chittimalla@iiitb.ac.in)
 [![IEEE BHI 2026](https://img.shields.io/badge/IEEE_EMBS_BHI_'26-First_Author_(OpenReview)-8B5CF6?style=flat-square)](https://openreview.net/forum?id=ZgSLF1hkpt)
 [![IEEE BHI 2025](https://img.shields.io/badge/IEEE_EMBS_BHI_'25-IEEE_Xplore_(DOI)-00629B?style=flat-square)](https://doi.org/10.1109/BHI67747.2025.11269463)
-[![GoalGuard](https://img.shields.io/badge/Co--Founder-GoalGuard_(20k%2B_Downloads)-10B981?style=flat-square&logo=googleplay&logoColor=white)](https://goal-guard.vercel.app/)
+[![GoalGuard](https://img.shields.io/badge/Co--Founder-GoalGuard_(25k%2B_Downloads)-10B981?style=flat-square&logo=googleplay&logoColor=white)](https://goal-guard.vercel.app/)
 [![YouTube](https://img.shields.io/badge/YouTube-%40NotDefinitelyNotMe-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@NotDefinitelyNotMe)
 
 </div>
@@ -24,8 +25,9 @@
 
 I'm an undergraduate at IIIT Bangalore, still learning. I work on a mix of software (ML for biomedical signals, mobile apps, tooling) and hardware (RTL, FPGA, computer architecture). I also make videos about what I learn on [YouTube](https://www.youtube.com/@NotDefinitelyNotMe).
 
-- **[Resume (1 page)](./Unnath_Chittimalla_Resume.pdf)** · **[CV (full)](./Unnath_Chittimalla_CV.pdf)**
+- **[Portfolio](https://unnath.vercel.app)** · **[Resume (1 page)](./Unnath_Chittimalla_Resume.pdf)** · **[CV (full)](./Unnath_Chittimalla_CV.pdf)**
 - Reach me at **unnath.chittimalla@iiitb.ac.in**
+- JEE Mains 2023 AIR 12,474 · NTSE Stage 2 (Class 10)
 
 ---
 
@@ -40,7 +42,7 @@ I'm an undergraduate at IIIT Bangalore, still learning. I work on a mix of softw
 <td valign="top" width="50%">
 <b><i>Apps and tools</i></b><br>
 <b><a href="https://goal-guard.vercel.app/">GoalGuard</a> (Co-Founder)</b><br>
-Privacy-first Android app for blocking distractions, with <b>20,000+ downloads</b> across 20+ countries. Selected for Y Combinator Startup School India.<br>
+Privacy-first Android app for blocking distractions, with <b>25,000+ downloads</b> across 25+ countries. Selected for Y Combinator Startup School India.<br>
 <sub><a href="https://goal-guard.vercel.app/">Website</a> · <a href="https://play.google.com/store/apps/details?id=com.goalguard.app">Google Play</a></sub><br>
 <br>
 <b><a href="https://github.com/prakrititz/relayBrain">relayBrain</a></b><br>
@@ -49,6 +51,10 @@ Team project with <a href="https://github.com/prakrititz">@prakrititz</a> and ot
 <br>
 <b><a href="https://github.com/AspiringPianist/Distance-and-Direction-Estimation-from-IMU-Sensors"><code>Distance-and-Direction-Estimation-from-IMU-Sensors</code></a></b><br>
 IMU-only 2D dead reckoning. Reduces integration drift with FFT-informed Butterworth filters, Kalman filtering and a Random Forest velocity regressor (under 2.5% distance error against GPS ground truth in my tests).<br>
+<br>
+<b><a href="https://github.com/AspiringPianist/LabryinthMaze"><code>LabryinthMaze</code></a></b><br>
+Labyrinth++: a 3D maze in Three.js with custom GLSL Phong and Gouraud shaders, textured airplane and shark obstacles, and a Rube Goldberg machine in the open room.<br>
+<sub><a href="https://unnath.vercel.app/projects">Portfolio write-up</a></sub><br>
 <br>
 <b><i>ML and biomedical signal processing</i></b><br>
 <i>IEEE EMBS BHI papers</i><br><br>
@@ -61,9 +67,9 @@ IMU-only 2D dead reckoning. Reduces integration drift with FFT-informed Butterwo
 <sub><a href="https://doi.org/10.1109/BHI67747.2025.11269463">DOI: <code>10.1109/BHI67747.2025.11269463</code></a> · <a href="https://github.com/AspiringPianist/emg-estimation">Code (<code>emg-estimation</code>)</a></sub><br>
 <br>
 <b><i>Competitions and challenge projects</i></b><br>
-<b>Stage 2 Winner, <a href="https://ai-grand-challenge.in/">NCIIPC &amp; Startup India AI Grand Challenge (2026)</a></b><br>
-(Team Coders@IIITB) PS-11 Hyperspectral and Thermal Anomaly Detection pipelines.<br>
-<sub><a href="https://github.com/AspiringPianist/hyperspectral_anomaly_detection"><code>hyperspectral_anomaly_detection</code></a></sub><br>
+<b>Stage 3, <a href="https://ai-grand-challenge.in/">NCIIPC &amp; Startup India AI Grand Challenge (2026)</a></b><br>
+Team Coders@IIITB. PS-11 Hyperspectral and Thermal Anomaly Detection pipelines.<br>
+<sub><a href="https://vorpix-technologies.space/">Vorpix website</a> · <a href="https://github.com/AspiringPianist/hyperspectral_anomaly_detection"><code>hyperspectral_anomaly_detection</code></a></sub><br>
 <br>
 <b>1st Place, <a href="https://sites.google.com/view/vdvwc/home">ICDEC VDVWC Challenge (2024)</a></b><br>
 Modified YOLOv10 for adverse-weather vehicle detection.<br>
@@ -102,8 +108,8 @@ Multiplier-less Q15 fixed-point inner-product DSP core using <b>Distributed Arit
 <sub><code>gem5</code> · <code>DRAMsim3</code> · <code>DRAMPower</code> · <code>LTspice</code></sub><br>
 <br>
 <b><a href="https://github.com/AspiringPianist/ldpc-decoder-rtl"><code>ldpc-decoder-rtl</code></a></b><br>
-SystemVerilog RTL and functional simulation of a layered min-sum decoder; work in progress.<br>
-<sub><code>SystemVerilog</code> · <code>Verilator/Icarus</code> · <code>C++ golden model</code></sub><br>
+Ground-up SystemVerilog RTL of a path-unrolled 802.11ad LDPC decoder, verified bit-exact across all four code rates and taken through Cadence Genus synthesis and Innovus physical layout at 200 MHz.<br>
+<sub><code>SystemVerilog</code> · <code>Cadence Genus / Innovus</code> · <code>C++ golden model</code></sub><br>
 <br>
 <b><a href="https://github.com/AspiringPianist/openenv-dcdc-rl"><code>openenv-dcdc-rl</code></a> (spiceRL)</b><br>
 Small OpenEnv RL environment for sizing buck converter MOSFETs.<br>
